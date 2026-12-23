@@ -1,0 +1,18 @@
+name: BosyBoard
+version: 1.0.0
+main: pl.bosy.BosyBoard
+api-version: '1.21'
+commands:
+  forsa:
+    description: Stan konta i zarządzanie forsą
+  vpln:
+    description: Stan VPLN i zarządzanie
+  ranga:
+    description: Ustawia rangę na scoreboardzie
+  klan:
+    description: Ustawia klan na scoreboardzie
+  czek:
+    description: Tworzy czek
+permissions:
+  bosy.admin:
+    default: op
