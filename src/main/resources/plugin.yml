@@ -2,6 +2,8 @@ name: BosyBoard
 version: 1.0.0
 main: pl.bosy.BosyBoard
 api-version: '1.21'
+depend: [Vault]
+loadbefore: [Rynek, Sklep]
 commands:
   forsa:
     description: Stan konta i zarządzanie forsą
