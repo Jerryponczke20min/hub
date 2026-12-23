@@ -1,20 +1,14 @@
 name: BosyBoard
-version: 1.0.0
+version: '1.0.0'
 main: pl.bosy.BosyBoard
-api-version: '1.21'
+api-version: '1.21.4'
 depend: [Vault]
 loadbefore: [Rynek, Sklep]
 commands:
-  forsa:
-    description: Stan konta i zarządzanie forsą
-  vpln:
-    description: Stan VPLN i zarządzanie
-  ranga:
-    description: Ustawia rangę na scoreboardzie
-  klan:
-    description: Ustawia klan na scoreboardzie
-  czek:
-    description: Tworzy czek
+  forsa: { description: Forsa }
+  vpln: { description: Vpln }
+  ranga: { description: Ustawia range }
+  klan: { description: Ustawia klan }
+  czek: { description: Tworzy czek }
 permissions:
-  bosy.admin:
-    default: op
+  bosy.admin: { default: op }

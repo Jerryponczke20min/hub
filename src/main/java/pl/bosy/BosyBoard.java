@@ -57,6 +57,7 @@ public final class BosyBoard extends JavaPlugin implements Listener {
             catch (Exception e) { throw new IllegalStateException("Nie można wczytać data.yml", e); }
         }
         chequeKey = new NamespacedKey(this, "czek");
+        BosyEconomy.register(this, id -> balance(id, "forsa"), (id, v) -> setBalance(id, "forsa", v));
         getServer().getPluginManager().registerEvents(this, this);
         Bukkit.getScheduler().runTaskTimer(this, () -> Bukkit.getOnlinePlayers().forEach(p -> {
             update(p);
